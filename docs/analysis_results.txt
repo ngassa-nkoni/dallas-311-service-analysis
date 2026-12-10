@@ -1,0 +1,232 @@
+SELECT d.fiscal_year_label                                         AS fiscal_year,
+       COUNT(*)                                                    AS requests,
+       COUNT(f.met_promise)                                        AS measurable,
+       ROUND(100.0 * AVG(f.met_promise::int), 1)                   AS on_time_pct,
+       ROUND(PERCENTILE_CONT(0.5) WITHIN GROUP (ORDER BY f.days_to_close)::numeric, 2) AS median_days_to_close,
+       ROUND(PERCENTILE_CONT(0.9) WITHIN GROUP (ORDER BY f.days_to_close)::numeric, 1) AS p90_days_to_close
+FROM dw.fact_service_request f
+JOIN dw.dim_date d ON d.date = f.created_date
+WHERE NOT f.is_duplicate
+  AND d.fiscal_year BETWEEN 2021 AND 2027
+GROUP BY d.fiscal_year_label
+ORDER BY d.fiscal_year_label;
+ fiscal_year | requests | measurable | on_time_pct | median_days_to_close | p90_days_to_close 
+-------------+----------+------------+-------------+----------------------+-------------------
+ FY2021      |   398085 |     359664 |        57.0 |                 2.18 |              26.3
+ FY2022      |   422204 |     389403 |        56.0 |                 2.35 |              20.8
+ FY2023      |   447946 |     416760 |        56.1 |                 2.56 |              20.0
+ FY2024      |   447906 |     416450 |        62.9 |                 1.92 |              19.1
+ FY2025      |   463181 |     434064 |        58.8 |                 2.08 |              19.2
+ FY2026      |   418552 |     396915 |        64.1 |                 1.70 |              16.1
+ FY2027      |    72321 |      66446 |        64.4 |                 1.07 |              10.8
+(7 rows)
+
+WITH by_type AS (
+    SELECT dep.department,
+           rt.request_category,
+           MODE() WITHIN GROUP (ORDER BY f.promise_text)           AS usual_promise,
+           COUNT(f.met_promise)                                    AS measurable,
+           SUM((f.met_promise = FALSE)::int)                       AS late,
+           AVG(f.met_promise::int)                                 AS on_time,
+           PERCENTILE_CONT(0.5) WITHIN GROUP (ORDER BY f.days_to_close) AS median_days
+    FROM dw.fact_service_request f
+    JOIN dw.dim_date d          ON d.date = f.created_date
+    JOIN dw.dim_department dep  ON dep.department_key = f.department_key
+    JOIN dw.dim_request_type rt ON rt.request_type_key = f.request_type_key
+    WHERE d.fiscal_year = 2026
+    GROUP BY dep.department, rt.request_category
+)
+SELECT department,
+       request_category,
+       usual_promise,
+       measurable,
+       ROUND(100.0 * on_time, 1)                                   AS on_time_pct,
+       late,
+       ROUND(100.0 * late / SUM(late) OVER (), 1)                  AS pct_of_all_late,
+       ROUND(100.0 * SUM(late) OVER (ORDER BY late DESC) / SUM(late) OVER (), 1) AS cumulative_pct_late,
+       ROUND(median_days::numeric, 2)                              AS median_days
+FROM by_type
+WHERE late > 0
+ORDER BY late DESC
+LIMIT 15;
+                 department                 |            request_category             |  usual_promise   | measurable | on_time_pct | late  | pct_of_all_late | cumulative_pct_late | median_days 
+--------------------------------------------+-----------------------------------------+------------------+------------+-------------+-------+-----------------+---------------------+-------------
+ Code Compliance                            | Code Concern                            | 4 Business Days  |     116619 |        51.4 | 56707 |            39.8 |                39.8 |        5.75
+ Transportation and Public Works Department | Parking - Report a Violation            | 4 Hours          |      35733 |        40.6 | 21221 |            14.9 |                54.6 |        0.26
+ 311 Customer Service Center                | Water/Wastewater Line Locate - 311      | 1 Business Days  |      19121 |        70.7 |  5605 |             3.9 |                58.6 |        1.05
+ Dallas Animal Services                     | Animal Aggressive Behavior              | 6 Hours          |      10939 |        52.5 |  5193 |             3.6 |                62.2 |        0.22
+ Transportation and Public Works Department | Traffic Signal - Flashing               | 6 Hours          |       3606 |         1.1 |  3566 |             2.5 |                64.7 |        1.14
+ 311 Customer Service Center                | Complaint/Compliment - 311              | 5 Business Days  |       9796 |        64.8 |  3451 |             2.4 |                67.1 |        3.92
+ Police Department                          | Chronic Noise Complaint                 | 3 Business Days  |       3642 |        18.1 |  2984 |             2.1 |                69.2 |        8.56
+ Dallas Animal Services                     | Animal Lack of Care                     | 2 Calendar Days  |      12528 |        76.6 |  2937 |             2.1 |                71.3 |        0.15
+ Transportation and Public Works Department | Street Repair - Routine                 | 5 Business Days  |       4924 |        46.0 |  2660 |             1.9 |                73.1 |        6.93
+ Police Department                          | Extra Police Patrol                     | 3 Business Days  |       3210 |        27.1 |  2339 |             1.6 |                74.8 |        5.95
+ Sanitation                                 | Sanitation Missed Garbage               | 2 Business Days  |      11548 |        84.2 |  1824 |             1.3 |                76.1 |        1.36
+ Transportation and Public Works Department | Traffic Sign - Maintenance (Other)      | 3 Business Days  |       2494 |        28.3 |  1789 |             1.3 |                77.3 |        6.06
+ Parks Department                           | Park Maintenance/Misc                   | 7 Business Days  |       3808 |        59.6 |  1538 |             1.1 |                78.4 |        6.95
+ Code Compliance                            | Consumer Protection Complaint           | 10 Business Days |       2948 |        49.4 |  1491 |             1.0 |                79.4 |       14.35
+ Code Compliance                            | Single Family Rental Needs Registration | 7 Business Days  |       2156 |        32.1 |  1463 |             1.0 |                80.5 |       17.98
+(15 rows)
+
+WITH base AS (
+    SELECT (rt.request_category IN ('Code Concern', 'Parking - Report a Violation')) AS focus,
+           f.met_promise
+    FROM dw.fact_service_request f
+    JOIN dw.dim_date d          ON d.date = f.created_date
+    JOIN dw.dim_request_type rt ON rt.request_type_key = f.request_type_key
+    WHERE d.fiscal_year = 2026 AND f.met_promise IS NOT NULL
+)
+SELECT COUNT(*)                                                     AS measurable_requests,
+       ROUND(100.0 * SUM(focus::int) / COUNT(*), 1)                 AS focus_share_of_requests_pct,
+       ROUND(100.0 * SUM((focus AND NOT met_promise)::int)
+                   / SUM((NOT met_promise)::int), 1)                AS focus_share_of_late_pct,
+       ROUND(100.0 * AVG(met_promise::int), 1)                      AS actual_on_time_pct,
+       ROUND(100.0 * (SUM(CASE WHEN focus THEN 0 ELSE met_promise::int END)
+                      + 0.75 * SUM(focus::int)) / COUNT(*), 1)      AS on_time_if_focus_at_75_pct
+FROM base;
+ measurable_requests | focus_share_of_requests_pct | focus_share_of_late_pct | actual_on_time_pct | on_time_if_focus_at_75_pct 
+---------------------+-----------------------------+-------------------------+--------------------+----------------------------
+              396915 |                        38.4 |                    54.6 |               64.1 |                       74.1
+(1 row)
+
+SELECT d.fiscal_year_label                                         AS fiscal_year,
+       COUNT(*)                                                    AS requests,
+       ROUND(100.0 * AVG(f.met_promise::int), 1)                   AS on_time_pct,
+       ROUND(PERCENTILE_CONT(0.5) WITHIN GROUP (ORDER BY f.days_to_close)::numeric, 2) AS median_days
+FROM dw.fact_service_request f
+JOIN dw.dim_date d          ON d.date = f.created_date
+JOIN dw.dim_request_type rt ON rt.request_type_key = f.request_type_key
+WHERE rt.request_category = 'Code Concern'
+  AND d.fiscal_year BETWEEN 2021 AND 2027
+GROUP BY d.fiscal_year_label
+ORDER BY d.fiscal_year_label;
+ fiscal_year | requests | on_time_pct | median_days 
+-------------+----------+-------------+-------------
+ FY2021      |   108565 |        42.0 |       10.06
+ FY2022      |   115262 |        47.9 |        6.96
+ FY2023      |   111689 |        47.3 |        7.01
+ FY2024      |   124260 |        48.7 |        6.76
+ FY2025      |   129281 |        49.1 |        6.21
+ FY2026      |   118358 |        51.4 |        5.75
+ FY2027      |    18021 |        53.1 |        4.49
+(7 rows)
+
+SELECT d.month_number,
+       d.month_name,
+       ROUND(COUNT(*) / 6.0)                                       AS avg_requests_per_month,
+       ROUND(100.0 * AVG(f.met_promise::int), 1)                   AS on_time_pct,
+       ROUND(COUNT(*) FILTER (WHERE rt.request_category = 'Code Concern') / 6.0) AS avg_code_concern_requests,
+       ROUND(100.0 * AVG(f.met_promise::int) FILTER (WHERE rt.request_category = 'Code Concern'), 1) AS code_concern_on_time_pct
+FROM dw.fact_service_request f
+JOIN dw.dim_date d          ON d.date = f.created_date
+JOIN dw.dim_request_type rt ON rt.request_type_key = f.request_type_key
+WHERE d.fiscal_year BETWEEN 2021 AND 2026
+GROUP BY d.month_number, d.month_name
+ORDER BY d.month_number;
+ month_number | month_name | avg_requests_per_month | on_time_pct | avg_code_concern_requests | code_concern_on_time_pct 
+--------------+------------+------------------------+-------------+---------------------------+--------------------------
+            1 | Jan        |                  34080 |        60.9 |                      8016 |                     52.7
+            2 | Feb        |                  31097 |        63.2 |                      7573 |                     52.4
+            3 | Mar        |                  38567 |        61.5 |                     10289 |                     50.8
+            4 | Apr        |                  39264 |        60.5 |                     11149 |                     47.7
+            5 | May        |                  41326 |        57.5 |                     11573 |                     44.4
+            6 | Jun        |                  42645 |        55.2 |                     11839 |                     45.0
+            7 | Jul        |                  39998 |        57.5 |                     11251 |                     47.1
+            8 | Aug        |                  40036 |        57.8 |                     11270 |                     45.5
+            9 | Sep        |                  37210 |        58.3 |                     10450 |                     47.4
+           10 | Oct        |                  35903 |        59.2 |                      9603 |                     44.6
+           11 | Nov        |                  30939 |        60.0 |                      7590 |                     47.9
+           12 | Dec        |                  31878 |        60.4 |                      7300 |                     53.6
+(12 rows)
+
+SELECT rt.request_type,
+       f.promise_text,
+       MIN(f.created_date)                                         AS first_seen,
+       MAX(f.created_date)                                         AS last_seen,
+       COUNT(*)                                                    AS requests,
+       ROUND(100.0 * AVG(f.met_promise::int), 1)                   AS on_time_pct,
+       ROUND((PERCENTILE_CONT(0.5) WITHIN GROUP (ORDER BY f.days_to_close) * 24)::numeric, 1) AS median_hours_to_close
+FROM dw.fact_service_request f
+JOIN dw.dim_request_type rt ON rt.request_type_key = f.request_type_key
+WHERE rt.request_category = 'Traffic Signal - Flashing'
+  AND f.promise_text IS NOT NULL
+GROUP BY rt.request_type, f.promise_text
+HAVING COUNT(*) > 100
+ORDER BY first_seen;
+          request_type           |  promise_text   | first_seen | last_seen  | requests | on_time_pct | median_hours_to_close 
+---------------------------------+-----------------+------------+------------+----------+-------------+-----------------------
+ Traffic Signal - Flashing - TRN | 1 Business Days | 2020-09-30 | 2024-09-30 |    16301 |        88.3 |                  16.6
+ Traffic Signal - Flashing - TPW | 6 Hours         | 2024-10-01 | 2026-09-30 |     7639 |         1.7 |                  27.3
+ Traffic Signal - Flashing - TPW | 2 Business Days | 2026-10-01 | 2026-12-07 |      613 |        96.8 |                  26.7
+(3 rows)
+
+SELECT COUNT(*)                                                     AS closed_requests,
+       ROUND(100.0 * AVG((f.days_to_close * 24 <= 4)::int), 1)      AS within_4_hours_pct,
+       ROUND(100.0 * AVG((f.days_to_close * 24 <= 8)::int), 1)      AS within_8_hours_pct,
+       ROUND(100.0 * AVG((f.days_to_close * 24 <= 12)::int), 1)     AS within_12_hours_pct,
+       ROUND(100.0 * AVG((f.days_to_close * 24 <= 24)::int), 1)     AS within_24_hours_pct
+FROM dw.fact_service_request f
+JOIN dw.dim_date d          ON d.date = f.created_date
+JOIN dw.dim_request_type rt ON rt.request_type_key = f.request_type_key
+WHERE rt.request_category = 'Parking - Report a Violation'
+  AND d.fiscal_year = 2026
+  AND f.met_promise IS NOT NULL
+  AND f.closed_ts IS NOT NULL;
+ closed_requests | within_4_hours_pct | within_8_hours_pct | within_12_hours_pct | within_24_hours_pct 
+-----------------+--------------------+--------------------+---------------------+---------------------
+           35732 |               40.6 |               55.1 |                61.5 |                68.8
+(1 row)
+
+SELECT ds.district_name,
+       COUNT(*)                                                    AS requests,
+       ROUND(100.0 * AVG(f.met_promise::int), 1)                   AS on_time_pct,
+       ROUND(PERCENTILE_CONT(0.5) WITHIN GROUP (ORDER BY f.days_to_close)::numeric, 2) AS median_days,
+       ROUND(100.0 * AVG(f.met_promise::int) FILTER (WHERE rt.request_category = 'Code Concern'), 1) AS code_concern_on_time_pct,
+       RANK() OVER (ORDER BY AVG(f.met_promise::int))              AS worst_rank
+FROM dw.fact_service_request f
+JOIN dw.dim_date d          ON d.date = f.created_date
+JOIN dw.dim_district ds     ON ds.council_district = f.council_district
+JOIN dw.dim_request_type rt ON rt.request_type_key = f.request_type_key
+WHERE d.fiscal_year BETWEEN 2024 AND 2026
+  AND f.council_district <> 0
+GROUP BY ds.district_name
+ORDER BY on_time_pct;
+ district_name | requests | on_time_pct | median_days | code_concern_on_time_pct | worst_rank 
+---------------+----------+-------------+-------------+--------------------------+------------
+ District 12   |    52809 |        58.0 |        2.12 |                     42.5 |          1
+ District 14   |   112618 |        59.5 |        1.70 |                     53.7 |          2
+ District 11   |    58902 |        60.3 |        1.98 |                     42.3 |          3
+ District 2    |   124249 |        60.9 |        1.82 |                     51.3 |          4
+ District 10   |    66986 |        61.3 |        2.00 |                     48.2 |          5
+ District 4    |   137552 |        61.8 |        1.88 |                     49.9 |          6
+ District 3    |    85887 |        62.1 |        1.84 |                     50.2 |          7
+ District 8    |   106180 |        62.1 |        1.90 |                     47.3 |          8
+ District 7    |   121149 |        62.1 |        1.89 |                     50.8 |          9
+ District 6    |   114704 |        62.5 |        1.59 |                     50.1 |         10
+ District 9    |    92551 |        62.6 |        2.20 |                     50.1 |         11
+ District 1    |   107364 |        63.2 |        1.88 |                     53.4 |         12
+ District 5    |    94293 |        63.7 |        1.70 |                     48.4 |         13
+ District 13   |    88080 |        63.7 |        2.09 |                     48.2 |         14
+(14 rows)
+
+SELECT d.fiscal_year_label                                         AS fiscal_year,
+       ROUND(100.0 * AVG((c.channel_group = 'Phone')::int), 1)     AS phone_pct,
+       ROUND(100.0 * AVG((c.channel_group = 'Digital')::int), 1)   AS digital_pct,
+       ROUND(100.0 * AVG((c.channel_group = 'City-initiated / Other')::int), 1) AS city_initiated_pct
+FROM dw.fact_service_request f
+JOIN dw.dim_date d    ON d.date = f.created_date
+JOIN dw.dim_channel c ON c.channel_key = f.channel_key
+WHERE d.fiscal_year BETWEEN 2021 AND 2027
+GROUP BY d.fiscal_year_label
+ORDER BY d.fiscal_year_label;
+ fiscal_year | phone_pct | digital_pct | city_initiated_pct 
+-------------+-----------+-------------+--------------------
+ FY2021      |      48.4 |        39.4 |               12.2
+ FY2022      |      48.2 |        38.0 |               13.9
+ FY2023      |      49.7 |        39.7 |               10.6
+ FY2024      |      46.9 |        43.3 |                9.8
+ FY2025      |      48.1 |        42.2 |                9.7
+ FY2026      |      48.9 |        40.8 |               10.3
+ FY2027      |      48.1 |        45.8 |                6.1
+(7 rows)
+
