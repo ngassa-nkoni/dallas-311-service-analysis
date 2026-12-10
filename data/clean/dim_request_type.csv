@@ -1,0 +1,402 @@
+request_type_key,request_type,request_category,typical_promise
+1,*****no score ****,*****no score ****,5 Business Days
+2,***no score***,***no score***,5 Business Days
+3,***No score***,***No score***,5 Business Days
+4,***No Score***,***No Score***,5 Business Days
+5,***No score*****,***No score*****,5 Business Days
+6,***No Score*******,***No Score*******,5 Business Days
+7,***No violation ****,***No violation ****,5 Business Days
+8,24 Hour Parking Violation - DPD,24 Hour Parking Violation,3 Calendar Days
+9,24 hr parking,24 hr parking,4 Business Days
+10,311 Event Request - 311,311 Event Request - 311,2 Business Days
+11,ADA Accessibility Concerns - OEI,ADA Accessibility Concerns,7 Business Days
+12,ADA Accessibility Concerns - OHCE,ADA Accessibility Concerns,7 Business Days
+13,Air Pollution Complaint - OEQS,Air Pollution Complaint,10 Business Days
+14,Alley Repair,Alley Repair,5 Business Days
+15,Alley Repair - Routine - PBW,Alley Repair - Routine,14 Business Days
+16,Alley Repair - Routine - TPW,Alley Repair - Routine,10 Business Days
+17,Alley Rumble Strips New - TRN,Alley Rumble Strips New,10 Business Days
+18,Alley/Sidewalk/Street Repair - Hazardous - PBW,Alley/Sidewalk/Street Repair - Hazardous,1 Calendar Days
+19,Alley/Sidewalk/Street Repair - Hazardous - TPW,Alley/Sidewalk/Street Repair - Hazardous,1 Calendar Days
+20,Animal Aggressive Behavior - DAS,Animal Aggressive Behavior,6 Hours
+21,Animal Bite - DAS,Animal Bite,1 Calendar Days
+22,Animal Community Cat Nuisance - DAS,Animal Community Cat Nuisance,
+23,Animal Community Cat Program - DAS,Animal Community Cat Program,
+24,Animal Community Cat Spay/Neuter Services - DAS,Animal Community Cat Spay/Neuter Services,
+25,Animal confined- DAS,Animal confined,1 Calendar Days
+26,Animal Confined - DAS,Animal Confined,1 Calendar Days
+27,Animal Illegal Vending - DAS,Animal Illegal Vending,72 Hours
+28,Animal Lack of Care - DAS,Animal Lack of Care,1 Calendar Days
+29,Animal Loose - DAS,Animal Loose,1 Calendar Days
+30,Animal Loose Cat - DAS,Animal Loose Cat,
+31,Animal Nuisance - DAS,Animal Nuisance,15 Calendar Days
+32,Animal Owner Surrender - DAS,Animal Owner Surrender,
+33,Animal Wildlife - DAS,Animal Wildlife,
+34,Barricades - Pickup/Reset/Replace - PBW,Barricades - Pickup/Reset/Replace,1 Calendar Days
+35,Barricades - Pickup/Reset/Replace - TPW,Barricades - Pickup/Reset/Replace,1 Calendar Days
+36,Bike Lane Marking Maintenance – TPW,Bike Lane Marking Maintenance – TPW,7 Business Days
+37,Bike Lane Marking Maintenance – TRN,Bike Lane Marking Maintenance – TRN,7 Business Days
+38,Bike Paths/Routes - TRN,Bike Paths/Routes,7 Business Days
+39,Bike Share - TRN,Bike Share,2 Hours
+40,blocked Drive - duplicate,blocked Drive - duplicate,4 Hours
+41,Boarding Home Complaint - CCS,Boarding Home Complaint,7 Business Days
+42,Boarding Home Facilities - CCS,Boarding Home Facilities,10 Business Days
+43,Boarding Home Facilities  - CCS,Boarding Home Facilities,4 Business Days
+44,Bond Program Projects - BCM,Bond Program Projects,3 Business Days
+45,Bond Program Projects - OBP,Bond Program Projects,3 Business Days
+46,Bond Program Projects - PBW,Bond Program Projects,3 Business Days
+47,Building Permit Violation-DEV,Building Permit Violation,4 Business Days
+48,Building Permits Violation - DEV,Building Permits Violation,5 Business Days
+49,Building Permits Violation - PDD,Building Permits Violation,5 Business Days
+50,Building Permits Violation - SDC,Building Permits Violation,5 Business Days
+51,CCS,CCS,7 Business Days
+52,Chemical Spill Urgent - DWU,Chemical Spill Urgent,1 Business Days
+53,Chemical Spill Urgent - OEQS,Chemical Spill Urgent,1 Business Days
+54,Chronic Noise Complaint - DPD,Chronic Noise Complaint,3 Business Days
+55,City Hall on the Go Request - 311,City Hall on the Go Request - 311,2 Business Days
+56,City Property Management/ Real Estate - FMR,City Property Management/ Real Estate,5 Business Days
+57,City Property Management/ Real Estate - FRM,City Property Management/ Real Estate,5 Business Days
+58,City Property Management/ Real Estate - PBW,City Property Management/ Real Estate,5 Business Days
+59,City Property Management/ Real Estate - SDC,City Property Management/ Real Estate,3 Calendar Days
+60,City Services Discrimination Complaint - OHCE,City Services Discrimination Complaint,7 Business Days
+61,Clean Sweep - TPW,Clean Sweep,3 Business Days
+62,Clean Sweep Litter Removal - TPW,Clean Sweep Litter Removal,3 Business Days
+63,Code Compliance,Code Compliance,10 Business Days
+64,code concern,code concern,7 Business Days
+65,Code concern,Code concern,7 Business Days
+66,Code Concern,Code Concern,2 Business Days
+67,Code Concern-CCS,Code Concern,10 Business Days
+68,Code Concern - CCS,Code Concern,4 Business Days
+69,Code Concern - CCS - CP,Code Concern - CCS,4 Business Days
+70,code conern,code conern,7 Business Days
+71,Commercial Pool Complaint - CCS,Commercial Pool Complaint,2 Business Days
+72,Community Care Services - OCC,Community Care Services,3 Business Days
+73,community prosecution,community prosecution,4 Business Days
+74,Community Prosecution,Community Prosecution,4 Business Days
+75,Community Prosecution- CAO,Community Prosecution,4 Business Days
+76,Community Prosecution - CAO,Community Prosecution,4 Business Days
+77,Complaint/Compliment - 311,Complaint/Compliment - 311,5 Business Days
+78,Conservation District Violation - PDD,Conservation District Violation,5 Business Days
+79,Conservation District Violation - PNV,Conservation District Violation,5 Business Days
+80,Construction Right of Way/Status - PBW,Construction Right of Way/Status,7 Business Days
+81,Construction Right of Way/Status - TPW,Construction Right of Way/Status,7 Business Days
+82,Construction Site Complaint - DEV,Construction Site Complaint,3 Business Days
+83,Construction Site Complaint - PDD,Construction Site Complaint,7 Business Days
+84,Construction Site Complaint - SDC,Construction Site Complaint,3 Business Days
+85,Consumer Health,Consumer Health,4 Business Days
+86,Consumer Protection Complaint - CCS,Consumer Protection Complaint,10 Business Days
+87,Creek Bank Erosion - DWU,Creek Bank Erosion,5 Business Days
+88,Creek/Culvert Blockage - DWU,Creek/Culvert Blockage,10 Business Days
+89,Creek/Culvert Maintenance -DWU,Creek/Culvert Maintenance,14 Business Days
+90,Criminal Activities - DPD,Criminal Activities,3 Business Days
+91,Dead Animal Pick Up - DAS,Dead Animal Pick Up,1 Business Days
+92,Dead Animal Pick Up - SAN,Dead Animal Pick Up,1 Business Days
+93,Drainage Ditch Cleaning/Repairs - PBW,Drainage Ditch Cleaning/Repairs,14 Business Days
+94,Drainage Ditch Cleaning/Repairs - TPW,Drainage Ditch Cleaning/Repairs,14 Business Days
+95,Educational Request - DFR,Educational Request,2 Business Days
+96,Emerald Ash Borer Information Request - DWU,Emerald Ash Borer Information Request,5 Business Days
+97,Emergency Regulations Violation - CCS,Emergency Regulations Violation,3 Hours
+98,Extra Police Patrol - DPD,Extra Police Patrol,3 Business Days
+99,Fair Housing Complaint - EIO,Fair Housing Complaint,3 Business Days
+100,Fair Housing Complaint - FHO,Fair Housing Complaint,3 Business Days
+101,Fair Housing Complaint - OEI,Fair Housing Complaint,3 Business Days
+102,Fair Housing Complaint - OHCE,Fair Housing Complaint,3 Business Days
+103,Fair Park Parking Violation - TPW,Fair Park Parking Violation,4 Hours
+104,Fair Park Parking Violation - TRN,Fair Park Parking Violation,4 Hours
+105,Fire Inspection - DFR,Fire Inspection,10 Business Days
+106,Fireworks,Fireworks,
+107,Fireworks - DPD,Fireworks,
+108,Flooded Roadway Warning System - DWU,Flooded Roadway Warning System,5 Business Days
+109,Flooding - Emergency - PBW,Flooding - Emergency,1 Calendar Days
+110,Flooding - Emergency - TPW,Flooding - Emergency,1 Calendar Days
+111,Floodplain Project Inquiry - DWU,Floodplain Project Inquiry,5 Business Days
+112,Floodplain/Stormwater Project Inquiry - DWU,Floodplain/Stormwater Project Inquiry,5 Business Days
+113,Food Borne Illness - CCS,Food Borne Illness,1 Business Days
+114,Graffiti City Streets & Bridges - PBW,Graffiti City Streets & Bridges,7 Business Days
+115,Graffiti City Streets & Bridges - TPW,Graffiti City Streets & Bridges,7 Business Days
+116,Graffiti Traffic Sign - TPW,Graffiti Traffic Sign,5 Business Days
+117,Graffiti Traffic Sign - TRN,Graffiti Traffic Sign,5 Business Days
+118,Graffiti Traffic Signal - TPW,Graffiti Traffic Signal,5 Business Days
+119,Graffiti Traffic Signal - TRN,Graffiti Traffic Signal,5 Business Days
+120,Guardrail - New - TPW,Guardrail - New,10 Business Days
+121,Guardrail - New - TRN,Guardrail - New,10 Business Days
+122,Guardrail Repair - Hazardous - PBW,Guardrail Repair - Hazardous,1 Calendar Days
+123,Guardrail Repair - Hazardous - TPW,Guardrail Repair - Hazardous,1 Calendar Days
+124,Guardrail Repair - Routine - PBW,Guardrail Repair - Routine,3 Business Days
+125,Guardrail Repair - Routine - TPW,Guardrail Repair - Routine,3 Business Days
+126,Handicap Parking Violation - DPD,Handicap Parking Violation,3 Business Days
+127,HEAVY CLEAN,HEAVY CLEAN,4 Business Days
+128,High Water Flooded Roadway Alarm Warning System - PBW,High Water Flooded Roadway Alarm Warning System,1 Calendar Days
+129,High Water Flooded Roadway Alarm Warning System - TPW,High Water Flooded Roadway Alarm Warning System,1 Calendar Days
+130,Historic District Violation - OHP,Historic District Violation,5 Business Days
+131,Historic District Violation - PDD,Historic District Violation,5 Business Days
+132,Historic District Violation - PNV,Historic District Violation,5 Business Days
+133,Historic/Conservation District Violation - DEV,Historic/Conservation District Violation,5 Business Days
+134,Historic/Conservation District Violation - SDC,Historic/Conservation District Violation,5 Business Days
+135,Homeless Encampment,Homeless Encampment,4 Business Days
+136,Homeless Encampment - ECR,Homeless Encampment,5 Business Days
+137,Homeless Encampment - EMCR,Homeless Encampment,5 Business Days
+138,Homeless Encampment - OHS,Homeless Encampment,5 Business Days
+139,Homeless Meal Event - CCS,Homeless Meal Event,3 Business Days
+140,Housing & Neighborhood Revitalization – HOU,Housing & Neighborhood Revitalization – HOU,3 Business Days
+141,Housing & Neighborhood Revitalization – OHCE,Housing & Neighborhood Revitalization – OHCE,3 Business Days
+142,ICR Consumer Protection Complaint - CCS,ICR Consumer Protection Complaint,10 Business Days
+143,illegal dump abatement,illegal dump abatement,4 Business Days
+144,illegal dumping abatement,illegal dumping abatement,4 Business Days
+145,Illegal Dumping Sign - CCS,Illegal Dumping Sign,10 Business Days
+146,Illegal Dumping Sign - CDS,Illegal Dumping Sign,10 Business Days
+147,Illegal Dumping Sign - MSH,Illegal Dumping Sign,10 Business Days
+148,Illegal Dumping Urgent - DWU,Illegal Dumping Urgent,1 Calendar Days
+149,Illegal Dumping Urgent - OEQS,Illegal Dumping Urgent,1 Calendar Days
+150,Illegal Removal of Protected Tree - DEV,Illegal Removal of Protected Tree,7 Business Days
+151,Illegal Removal of Protected Tree - PDD,Illegal Removal of Protected Tree,7 Business Days
+152,Illegal Removal of Protected Tree - SDC,Illegal Removal of Protected Tree,5 Business Days
+153,Illegal Spray Painting - DFR,Illegal Spray Painting,3 Business Days
+154,Inclement Weather Shelter Transportation - EMCR,Inclement Weather Shelter Transportation,4 Hours
+155,Inclement Weather Shelter Transportation - OHS,Inclement Weather Shelter Transportation,4 Hours
+156,Inlet/Storm Drain Cleaning - DWU,Inlet/Storm Drain Cleaning,5 Business Days
+157,Inlet/Storm Drain Stopped Up - Hazardous - DWU,Inlet/Storm Drain Stopped Up - Hazardous,1 Business Days
+158,Interagency - PBW,Interagency,3 Business Days
+159,Interagency - TPW,Interagency,3 Business Days
+160,Landlord Retaliation After Reported Code Violation - CAO,Landlord Retaliation After Reported Code Violation,10 Business Days
+161,Landscaping Violation (Arborist) - PDD,Landscaping Violation (Arborist),5 Business Days
+162,Landscaping Violation (Arborist) - PDV,Landscaping Violation (Arborist),5 Business Days
+163,Library Concerns - LIB,Library Concerns,3 Business Days
+164,Lid Cover Broken - Routine - PBW,Lid Cover Broken - Routine,3 Business Days
+165,Lid Cover Broken - Routine - TPW,Lid Cover Broken - Routine,3 Business Days
+166,Lid Cover Broken/Missing - Hazardous - PBW,Lid Cover Broken/Missing - Hazardous,1 Calendar Days
+167,Lid Cover Broken/Missing - Hazardous - TPW,Lid Cover Broken/Missing - Hazardous,1 Calendar Days
+168,Lock/Unlock Knox Lock or Box - DFR,Lock/Unlock Knox Lock or Box,3 Business Days
+169,Locked/Blocked Exit - DFR,Locked/Blocked Exit,1 Business Days
+170,Median/Right of Way Maintenance - PBW,Median/Right of Way Maintenance,7 Business Days
+171,Median/Right of Way Maintenance - TPW,Median/Right of Way Maintenance,3 Business Days
+172,Miscellaneous Service Request - 311,Miscellaneous Service Request - 311,5 Business Days
+173,Mobile Food Complaint - CCS,Mobile Food Complaint,14 Business Days
+174,Mobility Planning - TRN,Mobility Planning,7 Business Days
+175,Mosquito - Beekeeper Notification - CCS,Mosquito - Beekeeper Notification,2 Business Days
+176,Mosquito - Do Not Spray - CCS,Mosquito - Do Not Spray,1 Business Days
+177,mosquitoes investigation - CCS,mosquitoes investigation,4 Business Days
+178,Motor Vehicle Idling - CDS,Motor Vehicle Idling,1 Business Days
+179,Motor Vehicle Idling - MCD,Motor Vehicle Idling,1 Business Days
+180,Motor Vehicle Idling - MSH,Motor Vehicle Idling,1 Business Days
+181,MOWmentum Program - PBW,MOWmentum Program,3 Business Days
+182,MOWmentum Program - TPW,MOWmentum Program,3 Business Days
+183,Multi-Family,Multi-Family,4 Business Days
+184,Multi-Tenant Pool Inspection - CCS,Multi-Tenant Pool Inspection,4 Business Days
+185,Narcotics/Vice Complaint - DPD,Narcotics/Vice Complaint,5 Business Days
+186,Neighborhood Code Tracking - CCS,Neighborhood Code Tracking,4 Business Days
+187,New Street/Sidewalk/Alley - PBW,New Street/Sidewalk/Alley,3 Business Days
+188,New Street/Sidewalk/Alley - TPW,New Street/Sidewalk/Alley,3 Business Days
+189,Night Detail: Parking in Fire Lane/ Fire Hydrants - DFR,Night Detail: Parking in Fire Lane/ Fire Hydrants,3 Business Days
+190,Objects Dropped in Inlet - Hazardous - PBW,Objects Dropped in Inlet - Hazardous,1 Calendar Days
+191,Objects Dropped in Inlet - Hazardous - TPW,Objects Dropped in Inlet - Hazardous,1 Calendar Days
+192,Occupancy Load Violation - DFR,Occupancy Load Violation,1 Business Days
+193,Panhandling - DPD,Panhandling,3 Business Days
+194,Park Emergency Regulations Violation - PKR,Park Emergency Regulations Violation,
+195,Park Maintenance/Misc - PKR,Park Maintenance/Misc,7 Business Days
+196,Park Maintenance/Misc - PKR FAC,Park Maintenance/Misc - PKR FAC,7 Business Days
+197,Park Maintenance/Misc - PKR Forestry,Park Maintenance/Misc - PKR Forestry,7 Business Days
+198,Parking - Report a Violation - TPW,Parking - Report a Violation,4 Hours
+199,Parking - Report a Violation - TRN,Parking - Report a Violation,4 Hours
+200,Parking - Valet Complaint - TPW,Parking - Valet Complaint,2 Business Days
+201,Parking - Valet Complaint - TRN,Parking - Valet Complaint,2 Business Days
+202,Parking in Fire Lane/ Fire Hydrants - DFR,Parking in Fire Lane/ Fire Hydrants,3 Business Days
+203,Paving Reconstruction Project - PBW,Paving Reconstruction Project,3 Business Days
+204,Paving Reconstruction Project - TPW,Paving Reconstruction Project,3 Business Days
+205,Paving Street Resurface Program - PBW,Paving Street Resurface Program,3 Business Days
+206,Paving Street Resurface Program - TPW,Paving Street Resurface Program,3 Business Days
+207,Pay Lot Booting - AVI,Pay Lot Booting,5 Business Days
+208,Pay Lot Booting - TPW,Pay Lot Booting,5 Business Days
+209,Pool Complaint,Pool Complaint,4 Business Days
+210,Pot Hole - Hazardous - PBW,Pot Hole - Hazardous,1 Calendar Days
+211,Pot Hole - Hazardous - TPW,Pot Hole - Hazardous,12 Hours
+212,Pot Hole - Routine - PBW,Pot Hole - Routine,3 Business Days
+213,Pot Hole - Routine - TPW,Pot Hole - Routine,3 Business Days
+214,Private Development Coordination - DEV,Private Development Coordination,3 Business Days
+215,Private Development Coordination - PDD,Private Development Coordination,3 Business Days
+216,Private Development Coordination - SDC,Private Development Coordination,3 Business Days
+217,Railroad Crossing Repair - PBW,Railroad Crossing Repair,7 Business Days
+218,Railroad Crossing Repair - TPW,Railroad Crossing Repair,7 Business Days
+219,Report a parking violation-TRN,Report a parking violation,4 Business Days
+220,Resident Only Parking Permit - TPW,Resident Only Parking Permit,3 Business Days
+221,Resident Only Parking Permit - TRN,Resident Only Parking Permit,3 Business Days
+222,Restaurant/Food Complaint - CCS,Restaurant/Food Complaint,5 Business Days
+223,Risk Management Claim Form Request - RSK,Risk Management Claim Form Request,3 Business Days
+224,Road Hump/Speed Bump Request - TRN,Road Hump/Speed Bump Request,5 Business Days
+225,Sand Removal Request - PBW,Sand Removal Request,14 Business Days
+226,Sand Removal Request - TPW,Sand Removal Request,14 Business Days
+227,Sanitation Annual 20 Cubic Yard Exemption - SAN,Sanitation Annual 20 Cubic Yard Exemption,
+228,Sanitation Commercial Roll Cart Services - SAN,Sanitation Commercial Roll Cart Services,5 Business Days
+229,Sanitation Commercial Services - SAN,Sanitation Commercial Services,5 Business Days
+230,Sanitation Cost-Plus - SAN,Sanitation Cost-Plus,3 Business Days
+231,Sanitation District Billing Dispute - SAN,Sanitation District Billing Dispute,5 Business Days
+232,Sanitation Helping Hands - SAN,Sanitation Helping Hands,5 Business Days
+233,Sanitation Litter Cans - SAN,Sanitation Litter Cans,3 Calendar Days
+234,Sanitation Missed Brush/Bulk - SAN,Sanitation Missed Brush/Bulk,5 Business Days
+235,Sanitation Missed Garbage - SAN,Sanitation Missed Garbage,2 Business Days
+236,Sanitation Missed Recycle - SAN,Sanitation Missed Recycle,2 Business Days
+237,Sanitation Pack-Out - SAN,Sanitation Pack-Out,5 Business Days
+238,Sanitation Pack Out/Helping Hands - SAN,Sanitation Pack Out/Helping Hands,5 Calendar Days
+239,Sanitation Property Damage - SAN,Sanitation Property Damage,3 Business Days
+240,Sanitation Roll Cart Maintenance/Delivery - SAN,Sanitation Roll Cart Maintenance/Delivery,3 Business Days
+241,Sanitation Same Day Missed Collection - SAN,Sanitation Same Day Missed Collection,
+242,School Crossing Guard - CDS,School Crossing Guard,3 Business Days
+243,School Crossing Guard - MCD,School Crossing Guard,3 Business Days
+244,School Crossing Guard - MSH,School Crossing Guard,3 Business Days
+245,School Zone Flasher Maintenance - TPW,School Zone Flasher Maintenance,2 Business Days
+246,Scooter Share - TRN,Scooter Share,2 Hours
+247,Scooter/Bike Shared Dockless Vehicle - TPW,Scooter/Bike Shared Dockless Vehicle,4 Hours
+248,Scooter/Bike Shared Dockless Vehicle - TRN,Scooter/Bike Shared Dockless Vehicle,4 Hours
+249,Sewage Discharge - OEQS,Sewage Discharge,1 Business Days
+250,Sewage Discharge Urgent- DWU,Sewage Discharge Urgent,1 Calendar Days
+251,Sewage Discharge Urgent- OEQS,Sewage Discharge Urgent,1 Calendar Days
+252,Sewer Problems - DWU,Sewer Problems,2 Business Days
+253,Shopping Cart Routine Pickup - PBW,Shopping Cart Routine Pickup,3 Business Days
+254,Shopping Cart Routine Pickup - TPW,Shopping Cart Routine Pickup,3 Business Days
+255,Shopping Carts - PBW,Shopping Carts,1 Calendar Days
+256,Shopping Carts - TPW,Shopping Carts,1 Calendar Days
+257,Short Term/Vacation Rental Survey - CCS,Short Term/Vacation Rental Survey,
+258,SIDEWALK REPAIR,SIDEWALK REPAIR,1 Calendar Days
+259,Sidewalk Replacement Program - PBW,Sidewalk Replacement Program,3 Business Days
+260,Sidewalk Replacement Program - TPW,Sidewalk Replacement Program,3 Business Days
+261,Sidewalk Utility Obstruction - PBW,Sidewalk Utility Obstruction,10 Business Days
+262,Sidewalk Utility Obstruction - TPW,Sidewalk Utility Obstruction,10 Business Days
+263,Single Family need registration,Single Family need registration,4 Business Days
+264,Single Family Need Registration-CCS,Single Family Need Registration,4 Business Days
+265,single family needs registration,single family needs registration,4 Business Days
+266,Single Family Needs Registration,Single Family Needs Registration,4 Business Days
+267,Single Family Needs Registration- CCS,Single Family Needs Registration,4 Business Days
+268,Single Family Needs Registration - CCS,Single Family Needs Registration,4 Business Days
+269,Single Family Registration- CCS,Single Family Registration,4 Business Days
+270,Single Family Rental Inspection - CCS,Single Family Rental Inspection,4 Business Days
+271,single family rental needs registration,single family rental needs registration,4 Business Days
+272,Single Family Rental Needs Registration - CCS,Single Family Rental Needs Registration,7 Business Days
+273,smoke detector request,smoke detector request,10 Business Days
+274,Smoke Detector Request,Smoke Detector Request,10 Business Days
+275,Smoke Detector Request- DFR,Smoke Detector Request,10 Business Days
+276,Smoke Detector Request - DFR,Smoke Detector Request,2 Business Days
+277,Smoking Violation - CCS,Smoking Violation,7 Business Days
+278,Snow/Ice Sanding - Hazardous - PBW,Snow/Ice Sanding - Hazardous,1 Calendar Days
+279,Snow/Ice Sanding - Hazardous - TPW,Snow/Ice Sanding - Hazardous,1 Calendar Days
+280,Social Services Request - ECR,Social Services Request,3 Business Days
+281,Social Services Request - EMCR,Social Services Request,3 Business Days
+282,Social Services Request - IPS,Social Services Request,3 Business Days
+283,Social Services Rquest - IPS,Social Services Rquest,3 Business Days
+284,Special Events Non-Permitted Activity Complaint - CES,Special Events Non-Permitted Activity Complaint,24 Hours
+285,Special Events Permit Request - CES,Special Events Permit Request,5 Business Days
+286,Speed Limit Change Request - TPW,Speed Limit Change Request,10 Business Days
+287,Speed Limit Change Request - TRN,Speed Limit Change Request,10 Business Days
+288,SRD,SRD,5 Business Days
+289,Steel Plates in Street - PBW,Steel Plates in Street,1 Calendar Days
+290,Steel Plates in Street - TPW,Steel Plates in Street,1 Calendar Days
+291,Storm Drainage/Flooding Complaint - DWU,Storm Drainage/Flooding Complaint,5 Business Days
+292,Storm Sewer Line Locate - DWU,Storm Sewer Line Locate,5 Business Days
+293,Storm Water Construction Site Urgent - DWU,Storm Water Construction Site Urgent,1 Calendar Days
+294,Storm Water Construction Site Urgent - OEQS,Storm Water Construction Site Urgent,1 Calendar Days
+295,Storm Water Industrial Site Urgent - DWU,Storm Water Industrial Site Urgent,3 Calendar Days
+296,Storm Water Industrial Site Urgent - OEQS,Storm Water Industrial Site Urgent,3 Calendar Days
+297,Street Feeding/Homeless Meal - CCS,Street Feeding/Homeless Meal,3 Business Days
+298,Street Lighting- New/Relocation - TPW,Street Lighting- New/Relocation,10 Business Days
+299,Street Lighting- New/Relocation - TRN,Street Lighting- New/Relocation,10 Business Days
+300,Street Lighting - Maintenance- TPW,Street Lighting - Maintenance,2 Business Days
+301,Street Lighting - Maintenance- TRN,Street Lighting - Maintenance,5 Business Days
+302,street repair,street repair,3 Business Days
+303,Street Repair - Routine - PBW,Street Repair - Routine,10 Business Days
+304,Street Repair - Routine - TPW,Street Repair - Routine,5 Business Days
+305,Street Spillage/Debris in Right of Way - Hazardous - PBW,Street Spillage/Debris in Right of Way - Hazardous,1 Calendar Days
+306,Street Spillage/Debris in Right of Way - Hazardous - TPW,Street Spillage/Debris in Right of Way - Hazardous,12 Hours
+307,Street Sweeping - Thoroughfares - PBW,Street Sweeping - Thoroughfares,3 Business Days
+308,Street Sweeping - Thoroughfares - TPW,Street Sweeping - Thoroughfares,3 Business Days
+309,Street/Road Blockage - TPW,Street/Road Blockage,6 Hours
+310,Street/Road Blockage - TRN,Street/Road Blockage,1 Calendar Days
+311,Street/Road/Driveway Blockage - TPW,Street/Road/Driveway Blockage,6 Hours
+312,Streets Referral Pickup - SAN,Streets Referral Pickup,
+313,Survey Questions - PBW,Survey Questions,3 Business Days
+314,Survey Questions - TPW,Survey Questions,3 Business Days
+315,Swimming Pool Discharge Urgent - DWU,Swimming Pool Discharge Urgent,1 Calendar Days
+316,Swimming Pool Discharge Urgent - OEQS,Swimming Pool Discharge Urgent,1 Calendar Days
+317,Towing Complaint - AVI,Towing Complaint,3 Business Days
+318,Towing Complaint - TPW,Towing Complaint,3 Business Days
+319,Traffic - Construction Signs - PBW,Traffic - Construction Signs,1 Business Days
+320,Traffic - Construction Signs - TPW,Traffic - Construction Signs,1 Business Days
+321,Traffic - Sign - New - TPW,Traffic - Sign - New,10 Business Days
+322,Traffic - Speed Control - TPW,Traffic - Speed Control,120 Business Days
+323,Traffic - Speed Control - TRN,Traffic - Speed Control,5 Business Days
+324,Traffic - Street Closure - TRN,Traffic - Street Closure,7 Business Days
+325,Traffic Markings - Broken Traffic Button - TRN,Traffic Markings - Broken Traffic Button,1 Business Days
+326,Traffic Markings - Large Cast Iron Button Removal - TPW,Traffic Markings - Large Cast Iron Button Removal,3 Business Days
+327,Traffic Markings - Large Cast Iron Button Removal - TRN,Traffic Markings - Large Cast Iron Button Removal,3 Business Days
+328,Traffic Markings - Maintenance - TPW,Traffic Markings - Maintenance,6 Hours
+329,Traffic Markings - Maintenance - TRN,Traffic Markings - Maintenance,3 Business Days
+330,Traffic Markings - New - TPW,Traffic Markings - New,10 Business Days
+331,Traffic Markings - New - TRN,Traffic Markings - New,10 Business Days
+332,Traffic Sign - Knockdown - TPW,Traffic Sign - Knockdown,1 Business Days
+333,Traffic Sign - Knockdown - TRN,Traffic Sign - Knockdown,1 Business Days
+334,Traffic Sign - Maintenance (Other) - TPW,Traffic Sign - Maintenance (Other),3 Business Days
+335,Traffic Sign - Maintenance (Other) - TRN,Traffic Sign - Maintenance (Other),3 Business Days
+336,Traffic Sign - New,Traffic Sign - New,10 Business Days
+337,Traffic Sign - New - TPW,Traffic Sign - New,110 Business Days
+338,Traffic Sign - New - TRN,Traffic Sign - New,10 Business Days
+339,Traffic Sign - Other Dispatch - TPW,Traffic Sign - Other Dispatch,1 Business Days
+340,Traffic Sign - Other Dispatch - TRN,Traffic Sign - Other Dispatch,1 Business Days
+341,Traffic Sign - Visibility Obstruction - TPW,Traffic Sign - Visibility Obstruction,1 Business Days
+342,Traffic Sign - Visibility Obstruction - TRN,Traffic Sign - Visibility Obstruction,1 Business Days
+343,Traffic Signal - All Out - TPW,Traffic Signal - All Out,6 Hours
+344,Traffic Signal - All Out - TRN,Traffic Signal - All Out,1 Business Days
+345,Traffic Signal - Bulb Out/NonConflict Hd Trn VO - TPW,Traffic Signal - Bulb Out/NonConflict Hd Trn VO,1 Business Days
+346,Traffic Signal - Bulb Out/NonConflict Hd Trn VO - TRN,Traffic Signal - Bulb Out/NonConflict Hd Trn VO,3 Business Days
+347,Traffic Signal - Flashing - TPW,Traffic Signal - Flashing,6 Hours
+348,Traffic Signal - Flashing - TRN,Traffic Signal - Flashing,1 Business Days
+349,Traffic Signal - Head Turn (Conflicting) - TPW,Traffic Signal - Head Turn (Conflicting),1 Business Days
+350,Traffic Signal - Head Turn (Conflicting) - TRN,Traffic Signal - Head Turn (Conflicting),1 Business Days
+351,Traffic Signal - Knockdown - TPW,Traffic Signal - Knockdown,1 Business Days
+352,Traffic Signal - Knockdown - TRN,Traffic Signal - Knockdown,1 Business Days
+353,Traffic Signal - Lights Out All Directions - TPW,Traffic Signal - Lights Out All Directions,6 Hours
+354,Traffic Signal - Maintenance - Report a Problem - TPW,Traffic Signal - Maintenance - Report a Problem,4 Business Days
+355,Traffic Signal - Modification - TPW,Traffic Signal - Modification,10 Business Days
+356,Traffic Signal - New - TPW,Traffic Signal - New,10 Business Days
+357,Traffic Signal - New - TRN,Traffic Signal - New,10 Business Days
+358,Traffic Signal - Other Dispatch - TPW,Traffic Signal - Other Dispatch,6 Hours
+359,Traffic Signal - Other Dispatch - TRN,Traffic Signal - Other Dispatch,1 Business Days
+360,Traffic Signal - School Flasher Maintenance - TPW,Traffic Signal - School Flasher Maintenance,12 Hours
+361,Traffic Signal - School Flasher Maintenance - TRN,Traffic Signal - School Flasher Maintenance,1 Business Days
+362,Traffic Signal - Signal Head Turned/Not Visible - TPW,Traffic Signal - Signal Head Turned/Not Visible,1 Business Days
+363,Traffic Signal - Stuck - TPW,Traffic Signal - Stuck,1 Business Days
+364,Traffic Signal - Stuck - TRN,Traffic Signal - Stuck,1 Business Days
+365,Traffic Signal - Timing - TPW,Traffic Signal - Timing,1 Business Days
+366,Traffic Signal - Timing - TRN,Traffic Signal - Timing,1 Business Days
+367,Traffic Signal - Timing/Modification - TPW,Traffic Signal - Timing/Modification,10 Business Days
+368,Traffic Signal - Visibility Obstruction - TPW,Traffic Signal - Visibility Obstruction,1 Business Days
+369,Traffic Signal - Visibility Obstruction - TRN,Traffic Signal - Visibility Obstruction,1 Business Days
+370,Traffic Signals and Lighting - Line Locate - TPW,Traffic Signals and Lighting - Line Locate,5 Business Days
+371,Traffic Violations (Chronic) - DPD,Traffic Violations (Chronic),3 Business Days
+372,Transportation Complaint - AVI,Transportation Complaint,3 Business Days
+373,Transportation Complaint - TPW,Transportation Complaint,3 Business Days
+374,TREE DOWN,TREE DOWN,1 Calendar Days
+375,Tree Down/Low Limbs - PBW,Tree Down/Low Limbs,1 Calendar Days
+376,Tree Down/Low Limbs - TPW,Tree Down/Low Limbs,12 Hours
+377,Trinity River Levee Maintenance/Mowing - DWU,Trinity River Levee Maintenance/Mowing,7 Business Days
+378,Unknown,Unknown,4 Business Days
+379,Unsheltered Feeding - CCS,Unsheltered Feeding,3 Business Days
+380,Utility Complaint/Information - BMS,Utility Complaint/Information,10 Business Days
+381,Utility Complaint/Information - OBS,Utility Complaint/Information,10 Business Days
+382,Utility Cut/Hazardous - PBW,Utility Cut/Hazardous,1 Calendar Days
+383,Utility Cut/Hazardous - TPW,Utility Cut/Hazardous,1 Calendar Days
+384,Utility Cut/Routine - PBW,Utility Cut/Routine,3 Business Days
+385,Utility Cut/Routine - TPW,Utility Cut/Routine,3 Business Days
+386,Visibility Obstruction - Hazardous - PBW,Visibility Obstruction - Hazardous,1 Calendar Days
+387,Visibility Obstruction - Hazardous - TPW,Visibility Obstruction - Hazardous,1 Calendar Days
+388,Visibility Obstruction - PBW,Visibility Obstruction,3 Business Days
+389,Visibility Obstruction - TPW,Visibility Obstruction,3 Business Days
+390,Waste/Fraud/Abuse - AUD,Waste/Fraud/Abuse,5 Business Days
+391,Water Main Leak/Break - DWU,Water Main Leak/Break,3 Business Days
+392,Water Payments & Billing Inquiry - 311,Water Payments & Billing Inquiry - 311,4 Business Days
+393,Water Pollution Urgent - DWU,Water Pollution Urgent,1 Business Days
+394,Water Questions - 311,Water Questions - 311,4 Business Days
+395,Water Utilities Payment Plan Request,Water Utilities Payment Plan Request,1 Business Days
+396,Water Utilities Payment Plan Request - DWU,Water Utilities Payment Plan Request,1 Business Days
+397,Water/Sanitary Sewer Construction Project - DWU,Water/Sanitary Sewer Construction Project,7 Business Days
+398,Water/Wastewater Line Locate - 311,Water/Wastewater Line Locate - 311,1 Calendar Days
+399,Wheel Chair Ramp/Curb Cuts - PBW,Wheel Chair Ramp/Curb Cuts,3 Business Days
+400,Wheel Chair Ramp/Curb Cuts - TPW,Wheel Chair Ramp/Curb Cuts,3 Business Days
+401,Yard Waste - OEQS,Yard Waste,5 Business Days

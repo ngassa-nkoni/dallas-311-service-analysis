@@ -1,0 +1,11 @@
+channel_key,channel,channel_group
+1,311-App,Digital
+2,AI Camera Detection,City-initiated / Other
+3,API,Digital
+4,Email,Digital
+5,Internal,City-initiated / Other
+6,Phone,Phone
+7,Proactive,City-initiated / Other
+8,System,City-initiated / Other
+9,Unknown,City-initiated / Other
+10,Web,Digital
