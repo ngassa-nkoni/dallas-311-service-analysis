@@ -1,0 +1,7 @@
+# Large data files are not stored in Git.
+# Re-create them with: python python/extract_311.py  (then run sql/run_all.sql)
+data/raw/
+data/clean/fact_service_request.csv
+
+# Personal notes (kept local)
+docs/interview-guide.md
